@@ -1,50 +1,168 @@
+```html
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ejemplo · Landing page · LYNX</title><meta name="robots" content="noindex"><meta name="description" content="Ejemplo de cómo se vería una página tipo Landing page.">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/demo.css"><style>:root{--ink:#10302f;--jade:#1f6f66;--mint:#d6efe6;--coral:#ff7a59;--bg:#f5fbf8}
-body{background:var(--bg);color:var(--ink);font:400 1rem/1.65 'DM Sans',sans-serif}
-h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1}
-.w{max-width:1040px;margin:0 auto;padding:0 22px}
-header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
-.logo{font:800 1.3rem 'Bricolage Grotesque';letter-spacing:-.02em}.logo i{color:var(--coral);font-style:normal}
-.btn{display:inline-block;padding:14px 28px;border-radius:999px;border:0;background:var(--coral);color:#fff;font-weight:500;box-shadow:0 10px 22px -8px var(--coral)}
-.btn.dk{background:var(--ink);box-shadow:none}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 70px}
-h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;letter-spacing:-.035em}
-.lead{margin:20px 0 28px;font-size:1.12rem;max-width:460px;color:#456}
-.small{margin-top:16px;font-size:.88rem;color:#567}
-.arch{position:relative;width:min(100%,360px);aspect-ratio:3/4;margin:auto;border-radius:999px 999px 28px 28px;background:linear-gradient(165deg,#9ee0cd,var(--jade) 62%,var(--ink))}
-.arch::before{content:"";position:absolute;width:34%;aspect-ratio:1;border-radius:50%;left:50%;top:22%;transform:translateX(-50%);background:radial-gradient(circle,#fff6e6,#ffc9a8 70%);box-shadow:0 0 60px #ffd9bf}
-.float{position:absolute;left:-30px;bottom:34px;display:flex;gap:12px;align-items:center;padding:14px 18px;border-radius:18px;background:#fff;box-shadow:0 18px 40px rgba(16,48,47,.2)}
-.float b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--mint);color:var(--jade)}
-.float small{display:block;color:#678}
-.sec{padding:70px 0}.sec h2{font-size:clamp(1.8rem,4vw,2.8rem);letter-spacing:-.025em;margin-bottom:34px;max-width:560px}
-.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.ben{padding:28px;border-radius:26px;background:#fff}.ben svg{color:var(--jade);margin-bottom:14px}.ben h3{font-size:1.25rem;margin-bottom:6px}.ben p{color:#567}
-.steps{background:var(--ink);color:#fff;border-radius:34px;padding:50px 40px}.steps h2{color:#fff}
-.st{display:flex;gap:16px}.st b{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--coral);font-family:'Bricolage Grotesque'}
-.st p{color:#b8d4cf}
-.plan{padding:30px;border-radius:28px;background:#fff;border:2px solid transparent}.plan.hot{border-color:var(--coral)}
-.plan h3{font-size:1.2rem}.plan .p{font:800 2.6rem 'Bricolage Grotesque';margin:10px 0}.plan .p small{font-size:1rem;font-weight:500}
-.plan ul{list-style:none;padding:0;margin:0 0 22px;color:#456;display:grid;gap:8px}.plan li::before{content:"✓ ";color:var(--jade);font-weight:700}
-.quote{padding:28px;border-radius:26px;background:var(--mint)}.quote p{font-size:1.1rem}.quote small{display:block;margin-top:12px;color:#456}
-.cta{text-align:center;padding:70px 22px;border-radius:34px;background:linear-gradient(135deg,var(--jade),#124b46);color:#fff}
-.cta h2{margin:0 auto 22px;color:#fff}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.float{left:0}.steps{padding:36px 24px}}</style></head><body>
-<div class="w"><header><span class="logo">Casa<i>Jade</i></span><a class="btn" href="#reservar">Reservar cita</a></header>
-<section class="hero"><div><h1>Una hora para ti. Cero tensión.</h1><p class="lead">Masajes y relajación con terapeutas certificadas. Reserva en un minuto y llega a descansar.</p><a class="btn" href="#reservar">Reservar mi cita</a><p class="small">Lunes a sábado · Con cita previa</p></div>
-<div class="arch"><div class="float"><b>✓</b><span>Cita confirmada<small>Sábado · 10:00 a. m.</small></span></div></div></section>
-<section class="sec"><h2>Todo lo que necesitas para desconectar</h2><div class="g3">
-<div class="ben"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-14 14-14 0 9-6 14-14 14zM5 19c3-5 6-8 10-10"/></svg><h3>Productos naturales</h3><p>Aceites y esencias suaves para tu piel.</p></div><div class="ben"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Horarios flexibles</h3><p>Elige el día y la hora que mejor te quede.</p></div><div class="ben"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.5-7 10-7 10z"/></svg><h3>Atención personal</h3><p>Cada sesión se adapta a lo que tu cuerpo pide.</p></div></div></section>
-<section class="sec"><div class="steps"><h2>Reservar es muy fácil</h2><div class="g3"><div class="st"><b>1</b><div><h3>Elige tu masaje</h3><p>Mira las opciones y escoge una.</p></div></div><div class="st"><b>2</b><div><h3>Escríbenos</h3><p>Confirmamos tu horario por WhatsApp.</p></div></div><div class="st"><b>3</b><div><h3>Relájate</h3><p>Llegas y nosotras nos encargamos.</p></div></div></div></div></section>
-<section class="sec"><h2>Elige tu sesión</h2><div class="g3">
-<div class="plan"><h3>Relajante</h3><div class="p"><small>Q</small>250</div><ul><li>50 minutos</li><li>Aceites aromáticos</li></ul><a class="btn dk" href="#reservar">Reservar</a></div>
-<div class="plan hot"><h3>Descontracturante</h3><div class="p"><small>Q</small>320</div><ul><li>60 minutos</li><li>Enfoque en espalda y cuello</li><li>Toalla caliente</li></ul><a class="btn" href="#reservar">Reservar</a></div>
-<div class="plan"><h3>Piedras calientes</h3><div class="p"><small>Q</small>380</div><ul><li>75 minutos</li><li>Piedras volcánicas</li></ul><a class="btn dk" href="#reservar">Reservar</a></div></div></section>
-<section class="sec"><h2>Lo que dicen nuestras clientas</h2><div class="g3"><div class="quote"><p>“Salí como nueva. Muy puntuales y amables.”</p><small>Andrea M.</small></div><div class="quote"><p>“El mejor regalo que me he dado en meses.”</p><small>Paola R.</small></div></div></section>
-<section class="sec" id="reservar"><div class="cta"><h2>¿Lista para tu momento de calma?</h2><a class="btn" href="#reservar">Reservar por WhatsApp</a></div></section></div>
-<p class="demo-foot">Página de ejemplo con contenido ficticio · Diseñada por <a href="index.html"><b>LYNX</b></a></p>
-<div class="demobar"><a class="db-back" href="paginas-web.html">← Volver</a><span>Ejemplo: Landing page</span><a class="db-go" href="https://wa.me/50255338080?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20una%20p%C3%A1gina%20web%20tipo%20Landing%20page" target="_blank" rel="noopener">Quiero una así</a></div></body></html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ejemplo · Landing page · LYNX</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Ejemplo de cómo se vería una página tipo Landing page.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/demo.css">
+  <style>
+    :root{--ink:#10302f;--jade:#1f6f66;--mint:#d6efe6;--coral:#ff7a59;--bg:#f5fbf8}
+    body{background:var(--bg);color:var(--ink);font:400 1rem/1.65 'DM Sans',sans-serif}
+    h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1}
+    .w{max-width:1040px;margin:0 auto;padding:0 22px}
+    header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+    .logo{font:800 1.3rem 'Bricolage Grotesque';letter-spacing:-.02em}.logo i{color:var(--coral);font-style:normal}
+    .btn{display:inline-block;padding:14px 28px;border-radius:999px;border:0;background:var(--coral);color:#fff;font-weight:500;box-shadow:0 10px 22px -8px var(--coral)}
+    .btn.dk{background:var(--ink);box-shadow:none}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 70px}
+    h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;letter-spacing:-.035em}
+    .lead{margin:20px 0 28px;font-size:1.12rem;max-width:460px;color:#456}
+    .small{margin-top:16px;font-size:.88rem;color:#567}
+    .arch{position:relative;width:min(100%,360px);aspect-ratio:3/4;margin:auto;border-radius:999px 999px 28px 28px;background:linear-gradient(165deg,#9ee0cd,var(--jade) 62%,var(--ink))}
+    .arch::before{content:"";position:absolute;width:34%;aspect-ratio:1;border-radius:50%;left:50%;top:22%;transform:translateX(-50%);background:radial-gradient(circle,#fff6e6,#ffc9a8 70%);box-shadow:0 0 60px #ffd9bf}
+    .float{position:absolute;left:-30px;bottom:34px;display:flex;gap:12px;align-items:center;padding:14px 18px;border-radius:18px;background:#fff;box-shadow:0 18px 40px rgba(16,48,47,.2)}
+    .float b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--mint);color:var(--jade)}
+    .float small{display:block;color:#678}
+    .sec{padding:70px 0}.sec h2{font-size:clamp(1.8rem,4vw,2.8rem);letter-spacing:-.025em;margin-bottom:34px;max-width:560px}
+    .g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .ben{padding:28px;border-radius:26px;background:#fff}.ben svg{color:var(--jade);margin-bottom:14px}.ben h3{font-size:1.25rem;margin-bottom:6px}.ben p{color:#567}
+    .steps{background:var(--ink);color:#fff;border-radius:34px;padding:50px 40px}.steps h2{color:#fff}
+    .st{display:flex;gap:16px}.st b{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--coral);font-family:'Bricolage Grotesque'}
+    .st p{color:#b8d4cf}
+    .plan{padding:30px;border-radius:28px;background:#fff;border:2px solid transparent}.plan.hot{border-color:var(--coral)}
+    .plan h3{font-size:1.2rem}.plan .p{font:800 2.6rem 'Bricolage Grotesque';margin:10px 0}.plan .p small{font-size:1rem;font-weight:500}
+    .plan ul{list-style:none;padding:0;margin:0 0 22px;color:#456;display:grid;gap:8px}.plan li::before{content:"✓ ";color:var(--jade);font-weight:700}
+    .quote{padding:28px;border-radius:26px;background:var(--mint)}.quote p{font-size:1.1rem}.quote small{display:block;margin-top:12px;color:#456}
+    .cta{text-align:center;padding:70px 22px;border-radius:34px;background:linear-gradient(135deg,var(--jade),#124b46);color:#fff}
+    .cta h2{margin:0 auto 22px;color:#fff}
+    @media(max-width:760px){.hero{grid-template-columns:1fr}.float{left:0}.steps{padding:36px 24px}}
+  </style>
+</head>
+<body>
+  <div class="w">
+    <header>
+      <span class="logo">Casa<i>Jade</i></span>
+      <a class="btn" href="#reservar">Reservar cita</a>
+    </header>
+    <section class="hero">
+      <div>
+        <h1>Una hora para ti. Cero tensión.</h1>
+        <p class="lead">Masajes y relajación con terapeutas certificadas. Reserva en un minuto y llega a descansar.</p>
+        <a class="btn" href="#reservar">Reservar mi cita</a>
+        <p class="small">Lunes a sábado · Con cita previa</p>
+      </div>
+      <div class="arch">
+        <div class="float">
+          <b>✓</b>
+          <span>Cita confirmada<small>Sábado · 10:00 a. m.</small></span>
+        </div>
+      </div>
+    </section>
+    <section class="sec">
+      <h2>Todo lo que necesitas para desconectar</h2>
+      <div class="g3">
+        <div class="ben">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-14 14-14 0 9-6 14-14 14zM5 19c3-5 6-8 10-10"/></svg>
+          <h3>Productos naturales</h3>
+          <p>Aceites y esencias suaves para tu piel.</p>
+        </div>
+        <div class="ben">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <h3>Horarios flexibles</h3>
+          <p>Elige el día y la hora que mejor te quede.</p>
+        </div>
+        <div class="ben">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.5-7 10-7 10z"/></svg>
+          <h3>Atención personal</h3>
+          <p>Cada sesión se adapta a lo que tu cuerpo pide.</p>
+        </div>
+      </div>
+    </section>
+    <section class="sec">
+      <div class="steps">
+        <h2>Reservar es muy fácil</h2>
+        <div class="g3">
+          <div class="st">
+            <b>1</b>
+            <div><h3>Elige tu masaje</h3><p>Mira las opciones y escoge una.</p></div>
+          </div>
+          <div class="st">
+            <b>2</b>
+            <div><h3>Escríbenos</h3><p>Confirmamos tu horario por WhatsApp.</p></div>
+          </div>
+          <div class="st">
+            <b>3</b>
+            <div><h3>Relájate</h3><p>Llegas y nosotras nos encargamos.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="sec">
+      <h2>Elige tu sesión</h2>
+      <div class="g3">
+        <div class="plan">
+          <h3>Relajante</h3>
+          <div class="p"><small>Q</small>250</div>
+          <ul>
+            <li>50 minutos</li>
+            <li>Aceites aromáticos</li>
+          </ul>
+          <a class="btn dk" href="#reservar">Reservar</a>
+        </div>
+        <div class="plan hot">
+          <h3>Descontracturante</h3>
+          <div class="p"><small>Q</small>320</div>
+          <ul>
+            <li>60 minutos</li>
+            <li>Enfoque en espalda y cuello</li>
+            <li>Toalla caliente</li>
+          </ul>
+          <a class="btn" href="#reservar">Reservar</a>
+        </div>
+        <div class="plan">
+          <h3>Piedras calientes</h3>
+          <div class="p"><small>Q</small>380</div>
+          <ul>
+            <li>75 minutos</li>
+            <li>Piedras volcánicas</li>
+          </ul>
+          <a class="btn dk" href="#reservar">Reservar</a>
+        </div>
+      </div>
+    </section>
+    <section class="sec">
+      <h2>Lo que dicen nuestras clientas</h2>
+      <div class="g3">
+        <div class="quote">
+          <p>“Salí como nueva. Muy puntuales y amables.”</p>
+          <small>Andrea M.</small>
+        </div>
+        <div class="quote">
+          <p>“El mejor regalo que me he dado en meses.”</p>
+          <small>Paola R.</small>
+        </div>
+      </div>
+    </section>
+    <section class="sec" id="reservar">
+      <div class="cta">
+        <h2>¿Lista para tu momento de calma?</h2>
+        <a class="btn" href="#reservar">Reservar por WhatsApp</a>
+      </div>
+    </section>
+  </div>
+  <p class="demo-foot">Página de ejemplo con contenido ficticio · Diseñada por <a href="index.html"><b>LYNX</b></a></p>
+  <div class="demobar">
+    <a class="db-back" href="paginas-web.html">← Volver</a>
+    <span>Ejemplo: Landing page</span>
+    <a class="db-go" href="https://wa.me/50255338080?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20una%20p%C3%A1gina%20web%20tipo%20Landing%20page" target="_blank" rel="noopener">Quiero una así</a>
+  </div>
+</body>
+</html>
+```
