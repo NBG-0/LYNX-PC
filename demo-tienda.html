@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ejemplo · Tienda en línea · LYNX</title><meta name="robots" content="noindex"><meta name="description" content="Ejemplo de cómo se vería una página tipo Tienda en línea.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/demo.css"><style>:root{--ink:#16161a;--acc:#2f5bff;--bg:#fafafb}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.55 'Outfit',sans-serif}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:30;background:rgba(250,250,251,.95);border-bottom:1px solid #e6e6ea}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-weight:700;font-size:1.5rem;letter-spacing:-.03em}.logo i{color:var(--acc);font-style:normal}
+.cartbtn{position:relative;display:flex;align-items:center;gap:8px;padding:10px 18px;border:0;border-radius:999px;background:var(--ink);color:#fff;font-weight:500}
+.cartbtn b{display:grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:99px;background:var(--acc);font-size:.78rem}
+.banner{margin:22px 0;padding:44px 40px;border-radius:26px;color:#fff;background:linear-gradient(120deg,#2f5bff,#6a3dff 70%,#ff5da2 130%)}
+.banner h1{font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.03em;line-height:1.05;max-width:520px}.banner p{margin-top:10px;opacity:.9}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 18px}
+.chip{padding:10px 20px;border-radius:999px;border:1.5px solid #d8d8de;background:#fff;font-weight:500}.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px;padding-bottom:40px}
+.prod{background:#fff;border-radius:20px;overflow:hidden;border:1px solid #ececf0}
+.img{aspect-ratio:1;display:grid;place-items:center;font-size:.8rem;color:rgba(0,0,0,.45)}
+.pb{padding:16px}.pb h3{font-size:1.05rem;font-weight:500}.pb small{color:#777}
+.pr{display:flex;justify-content:space-between;align-items:center;margin-top:12px}.pr b{font-size:1.2rem}
+.add{padding:9px 16px;border:0;border-radius:99px;background:var(--acc);color:#fff;font-weight:500}.add:active{transform:scale(.96)}
+aside{position:fixed;top:0;right:0;bottom:0;z-index:50;width:min(380px,100%);background:#fff;box-shadow:-20px 0 50px rgba(0,0,0,.18);transform:translateX(105%);transition:transform .3s;display:flex;flex-direction:column;padding:22px}
+aside.open{transform:none}aside h2{display:flex;justify-content:space-between;align-items:center;font-size:1.3rem;margin-bottom:14px}
+.x{border:0;background:#f0f0f3;width:36px;height:36px;border-radius:50%}
+#items{list-style:none;padding:0;margin:0;flex:1;overflow:auto;display:grid;gap:10px;align-content:start}
+#items li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border-radius:14px;background:#f5f5f8}
+.q{display:flex;align-items:center;gap:8px}.q button{width:28px;height:28px;border:0;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.tot{display:flex;justify-content:space-between;padding:16px 0;font-size:1.2rem;font-weight:700}
+.ord{display:block;text-align:center;padding:15px;border-radius:99px;background:#25d366;color:#fff;font-weight:700}
+.ord.off{opacity:.45;pointer-events:none}.empty{text-align:center;color:#888;padding:30px 0}
+@media(max-width:600px){.banner{padding:30px 24px}}</style></head><body>
+<header><div class="w nav"><span class="logo">Brisa<i>.</i></span><button class="cartbtn" id="open" type="button" aria-label="Abrir carrito">Carrito <b id="n">0</b></button></div></header>
+<div class="w"><section class="banner"><h1>Nueva colección, hecha para el día a día.</h1><p>Envíos a todo el país · Paga al recibir</p></section>
+<div class="chips" id="chips"><button class="chip" type="button" aria-pressed="true">Todo</button><button class="chip" type="button" aria-pressed="false">Camisas</button><button class="chip" type="button" aria-pressed="false">Pantalones</button><button class="chip" type="button" aria-pressed="false">Accesorios</button></div>
+<div class="grid" id="grid"></div></div>
+<aside id="cart" aria-label="Carrito"><h2>Tu carrito <button class="x" id="close" type="button" aria-label="Cerrar">✕</button></h2><ul id="items"></ul><div class="tot"><span>Total</span><span id="tot">Q0</span></div><a class="ord off" id="ord" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a></aside>
+<p class="demo-foot">Página de ejemplo con contenido ficticio · Diseñada por <a href="index.html"><b>LYNX</b></a></p>
+<div class="demobar"><a class="db-back" href="paginas-web.html">← Volver</a><span>Ejemplo: Tienda en línea</span><a class="db-go" href="https://wa.me/50255338080?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20una%20p%C3%A1gina%20web%20tipo%20Tienda%20en%20l%C3%ADnea" target="_blank" rel="noopener">Quiero una así</a></div><script>var P=[["Camisa de lino",185,"Camisas","#cfe0ff"],["Camisa oxford",165,"Camisas","#e3dcff"],["Pantalón chino",245,"Pantalones","#ffe0cf"],["Jean recto",275,"Pantalones","#cfeaf0"],["Gorra clásica",85,"Accesorios","#ffd6e3"],["Cinturón de cuero",120,"Accesorios","#e8e2d6"],["Mochila urbana",320,"Accesorios","#d4f0dc"],["Lentes de sol",140,"Accesorios","#fff0c2"]];
+var C={},d=document,g=d.getElementById('grid');
+function card(p,i){var e=d.createElement('div');e.className='prod';e.dataset.c=p[2];
+e.innerHTML='<div class="img" style="background:'+p[3]+'">Foto del producto</div><div class="pb"><h3></h3><small>'+p[2]+'</small><div class="pr"><b>Q'+p[1]+'</b><button class="add" type="button">Agregar</button></div></div>';
+e.querySelector('h3').textContent=p[0];e.querySelector('.add').onclick=function(){C[p[0]]=C[p[0]]||{p:p[1],q:0};C[p[0]].q++;draw()};g.appendChild(e)}
+P.forEach(card);
+d.getElementById('chips').onclick=function(e){var b=e.target.closest('.chip');if(!b)return;
+this.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+g.querySelectorAll('.prod').forEach(function(p){p.hidden=!(b.textContent==='Todo'||p.dataset.c===b.textContent)})};
+function draw(){var u=d.getElementById('items'),k=Object.keys(C).filter(function(n){return C[n].q>0}),t=0,c=0,m='Hola, quiero pedir:';u.innerHTML='';
+if(!k.length){u.innerHTML='<li class="empty">Tu carrito está vacío</li>'}
+k.forEach(function(n){var it=C[n];t+=it.p*it.q;c+=it.q;m+='\n- '+n+' x'+it.q;var li=d.createElement('li');
+li.innerHTML='<span></span><span class="q"><button type="button">−</button><b>'+it.q+'</b><button type="button">+</button></span>';li.firstChild.textContent=n+' · Q'+it.p*it.q;
+var b=li.querySelectorAll('button');b[0].onclick=function(){it.q--;draw()};b[1].onclick=function(){it.q++;draw()};u.appendChild(li)});
+d.getElementById('n').textContent=c;d.getElementById('tot').textContent='Q'+t;
+var o=d.getElementById('ord');o.classList.toggle('off',!c);o.href='https://wa.me/?text='+encodeURIComponent(m+'\nTotal: Q'+t)}
+d.getElementById('open').onclick=function(){d.getElementById('cart').classList.add('open')};
+d.getElementById('close').onclick=function(){d.getElementById('cart').classList.remove('open')};draw();</script></body></html>
