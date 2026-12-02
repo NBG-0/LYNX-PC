@@ -1,145 +1,27 @@
-```html
 <!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Cotizador · LYNX Servicios de computación</title>
-  <meta name="description" content="Arma tu cotización de mantenimiento, programas y paquetes y envíala por WhatsApp.">
-  <meta name="theme-color" content="#f2f3f5">
-  <meta property="og:title" content="Cotizador · LYNX">
-  <meta property="og:description" content="Arma tu cotización de mantenimiento, programas y paquetes y envíala por WhatsApp.">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="es_GT">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Orbitron:wght@500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-  <a class="skip" href="#main">Saltar al contenido</a>
-  <div class="wall" aria-hidden="true"></div>
-  <div class="top">
-    <nav id="nav">
-      <a class="brand" href="index.html"><img class="logo" src="assets/logo.png" alt="" width="26" height="38">LYNX</a>
-      <ul>
-        <li><a href="index.html#inicio">Inicio</a></li>
-        <li><a href="index.html#mantenimiento">Mantenimiento</a></li>
-        <li><a href="index.html#servicios">Servicios</a></li>
-        <li><a href="cotizador.html" class=on aria-current=page>Cotizador</a></li>
-        <li><a href="index.html#contacto">Contacto</a></li>
-      </ul>
-      <a class="btn" href="https://wa.me/50255338080?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener">WhatsApp</a>
-      <button class="menu" id="menu" type="button" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i><i></i></button>
-    </nav>
-  </div>
-  <main id="main">
-    <div class="wrap">
-      <div class="phero rv">
-        <a class="back" href="index.html#servicios"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> Servicios</a>
-        <h1>Cotizador</h1>
-        <p>Elige lo que necesitas, mira el total y envía tu pedido por WhatsApp.</p>
-      </div>
-    </div>
-    <section class="sec">
-      <div class="wrap">
-        <div class="cot" id="cot">
-          <div class="card cotl rv">
-            <div class="grp">
-              <h3>Mantenimiento</h3>
-              <div class="opts">
-                <button type="button" class="opt" data-n="Mantenimiento Evolutivo" data-p="75" aria-pressed="false">Evolutivo <b>Q75</b></button>
-                <button type="button" class="opt" data-n="Mantenimiento Preventivo" data-p="150" aria-pressed="false">Preventivo <b>Q150</b></button>
-                <button type="button" class="opt" data-n="Mantenimiento Correctivo" data-p="200" aria-pressed="false">Correctivo <b>Q200</b></button>
-              </div>
-            </div>
-            <div class="grp">
-              <h3>Paquetes</h3>
-              <div class="opts">
-                <button type="button" class="opt" data-n="Paquete Sistema" data-p="150" aria-pressed="false">Sistema <b>Q150</b></button>
-                <button type="button" class="opt" data-n="Paquete Arquitec" data-p="120" aria-pressed="false">Arquitec <b>Q120</b></button>
-                <button type="button" class="opt" data-n="Paquete Diseño" data-p="80" aria-pressed="false">Diseño <b>Q80</b></button>
-              </div>
-            </div>
-            <div class="grp">
-              <h3>Programas · Q35 c/u</h3>
-              <div class="opts">
-                <button type="button" class="opt" data-n="Instalación de Illustrator" data-p="35" aria-pressed="false">Illustrator <b>Q35</b></button>
-                <button type="button" class="opt" data-n="Instalación de Photoshop" data-p="35" aria-pressed="false">Photoshop <b>Q35</b></button>
-                <button type="button" class="opt" data-n="Instalación de Premiere" data-p="35" aria-pressed="false">Premiere <b>Q35</b></button>
-                <button type="button" class="opt" data-n="Instalación de Fresco" data-p="35" aria-pressed="false">Fresco <b>Q35</b></button>
-                <button type="button" class="opt" data-n="Instalación de Audition" data-p="35" aria-pressed="false">Audition <b>Q35</b></button>
-                <button type="button" class="opt" data-n="Instalación de Animate" data-p="35" aria-pressed="false">Animate <b>Q35</b></button>
-                <button type="button" class="opt" data-n="Instalación de InDesign" data-p="35" aria-pressed="false">InDesign <b>Q35</b></button>
-                <button type="button" class="opt" data-n="Instalación de Adobe XD" data-p="35" aria-pressed="false">Adobe XD <b>Q35</b></button>
-                <button type="button" class="opt" data-n="Instalación de Acrobat Pro" data-p="35" aria-pressed="false">Acrobat Pro <b>Q35</b></button>
-                <button type="button" class="opt" data-n="Instalación de After Effects" data-p="35" aria-pressed="false">After Effects <b>Q35</b></button>
-              </div>
-            </div>
-            <div class="grp">
-              <h3>Programas · Q50 c/u</h3>
-              <div class="opts">
-                <button type="button" class="opt" data-n="Instalación de Revit" data-p="50" aria-pressed="false">Revit <b>Q50</b></button>
-                <button type="button" class="opt" data-n="Instalación de Maya" data-p="50" aria-pressed="false">Maya <b>Q50</b></button>
-                <button type="button" class="opt" data-n="Instalación de Lumion" data-p="50" aria-pressed="false">Lumion <b>Q50</b></button>
-                <button type="button" class="opt" data-n="Instalación de 3ds Max" data-p="50" aria-pressed="false">3ds Max <b>Q50</b></button>
-                <button type="button" class="opt" data-n="Instalación de AutoCAD" data-p="50" aria-pressed="false">AutoCAD <b>Q50</b></button>
-                <button type="button" class="opt" data-n="Instalación de SketchUp" data-p="50" aria-pressed="false">SketchUp <b>Q50</b></button>
-                <button type="button" class="opt" data-n="Instalación de Cinema 4D" data-p="50" aria-pressed="false">Cinema 4D <b>Q50</b></button>
-              </div>
-            </div>
-            <div class="grp">
-              <h3>Otros</h3>
-              <div class="opts">
-                <button type="button" class="opt" data-n="Microsoft Office" data-p="75" aria-pressed="false">Microsoft Office<b>Q75</b></button>
-                <button type="button" class="opt" data-n="Actualización de drivers" data-p="50" aria-pressed="false">Actualización de drivers <b>Q50</b></button>
-              </div>
-            </div>
-            <p class="mut sm">¿Página web o ensamblar? Se cotizan aparte: <a class="lnk" href="paginas-web.html">Páginas web</a> · <a class="lnk" href="ensamblar.html">Ensamblar</a></p>
-          </div>
-          <aside class="card sumc rv" aria-live="polite">
-            <h3>Tu pedido</h3>
-            <ul id="sum" class="sum"></ul>
-            <div class="total"><span>Total estimado</span><b id="tot">Q0</b></div>
-            <p class="mut sm">Precios de referencia; confirmamos al cotizar.</p>
-            <button class="btn" id="send" type="button">Pedir información por WhatsApp <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.2-4.5A9 9 0 1 1 21 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.5-2-1-.8.8c-1-.4-1.8-1.2-2.2-2.2l.8-.8-1-2z"/></svg></button>
-            <button class="clear" id="clear" type="button">Limpiar selección</button>
-          </aside>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div class="wrap">
-      <div class="fgrid">
-        <div>
-          <a class="brand" href="index.html"><img class="logo" src="assets/logo.png" alt="" width="26" height="38">LYNX</a>
-          <p>Servicios de computación para preservar, proteger y potenciar tus dispositivos.</p>
-        </div>
-        <div>
-          <h4>Servicios</h4>
-          <a href="index.html#mantenimiento">Mantenimiento</a>
-          <a href="programas.html">Programas</a>
-          <a href="paginas-web.html">Páginas web</a>
-          <a href="ensamblar.html">Ensamblar</a>
-          <a href="cotizador.html">Cotizador</a>
-        </div>
-        <div>
-          <h4>Contacto</h4>
-          <a href="https://wa.me/50255338080?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener">WhatsApp</a>
-          <a href="tel:+50255338080">+502 5533 8080</a>
-          <a href="https://instagram.com/lynx_gt_" target="_blank" rel="noopener">Instagram</a>
-          <a href="https://facebook.com/lynx_gt_" target="_blank" rel="noopener">Facebook</a>
-          <a href="index.html#faq">Preguntas frecuentes</a>
-        </div>
-      </div>
-      <div class="quote">“Preserva, protege y potencia tus dispositivos”</div>
-      <p class="copy">© 2026 LYNX · Servicios de computación</p>
-    </div>
-  </footer>
-  <a class="wafab" href="https://wa.me/50255338080?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.2-4.5A9 9 0 1 1 21 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.5-2-1-.8.8c-1-.4-1.8-1.2-2.2-2.2l.8-.8-1-2z"/></svg></a>
-  <script src="js/main.js"></script>
-</body>
-</html>
-```
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cotizador · LYNX Servicios de computación</title>
+<meta name="description" content="Arma tu cotización de mantenimiento, programas y paquetes y envíala por WhatsApp."><meta name="theme-color" content="#f2f3f5">
+<meta property="og:title" content="Cotizador · LYNX"><meta property="og:description" content="Arma tu cotización de mantenimiento, programas y paquetes y envíala por WhatsApp."><meta property="og:type" content="website"><meta property="og:locale" content="es_GT">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Orbitron:wght@500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head><body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="wall" aria-hidden="true"></div>
+<div class="top"><nav id="nav"><a class="brand" href="index.html"><img class="logo" src="assets/logo.png" alt="" width="26" height="38">LYNX</a>
+<ul><li><a href="index.html#inicio">Inicio</a></li><li><a href="index.html#mantenimiento">Mantenimiento</a></li><li><a href="index.html#servicios">Servicios</a></li><li><a href="cotizador.html" class=on aria-current=page>Cotizador</a></li><li><a href="index.html#contacto">Contacto</a></li></ul>
+<a class="btn" href="https://wa.me/50255338080?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener">WhatsApp</a>
+<button class="menu" id="menu" type="button" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i><i></i></button></nav></div>
+<main id="main"><div class="wrap"><div class="phero rv"><a class="back" href="index.html#servicios"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> Servicios</a><h1>Cotizador</h1><p>Elige lo que necesitas, mira el total y envía tu pedido por WhatsApp.</p></div></div>
+<section class="sec"><div class="wrap"><div class="cot" id="cot"><div class="card cotl rv"><div class="grp"><h3>Mantenimiento</h3><div class="opts"><button type="button" class="opt" data-n="Mantenimiento Evolutivo" data-p="75" aria-pressed="false">Evolutivo <b>Q75</b></button><button type="button" class="opt" data-n="Mantenimiento Preventivo" data-p="150" aria-pressed="false">Preventivo <b>Q150</b></button><button type="button" class="opt" data-n="Mantenimiento Correctivo" data-p="200" aria-pressed="false">Correctivo <b>Q200</b></button></div></div><div class="grp"><h3>Paquetes</h3><div class="opts"><button type="button" class="opt" data-n="Paquete Sistema" data-p="200" aria-pressed="false">Sistema <b>Q200</b></button><button type="button" class="opt" data-n="Paquete Arquitec" data-p="200" aria-pressed="false">Arquitec <b>Q200</b></button><button type="button" class="opt" data-n="Paquete Diseño" data-p="150" aria-pressed="false">Diseño <b>Q150</b></button></div></div><div class="grp"><h3>Programas · Q35 c/u</h3><div class="opts"><button type="button" class="opt" data-n="Instalación de Illustrator" data-p="35" aria-pressed="false">Illustrator <b>Q35</b></button><button type="button" class="opt" data-n="Instalación de Photoshop" data-p="35" aria-pressed="false">Photoshop <b>Q35</b></button><button type="button" class="opt" data-n="Instalación de Premiere" data-p="35" aria-pressed="false">Premiere <b>Q35</b></button><button type="button" class="opt" data-n="Instalación de Fresco" data-p="35" aria-pressed="false">Fresco <b>Q35</b></button><button type="button" class="opt" data-n="Instalación de Audition" data-p="35" aria-pressed="false">Audition <b>Q35</b></button><button type="button" class="opt" data-n="Instalación de Animate" data-p="35" aria-pressed="false">Animate <b>Q35</b></button><button type="button" class="opt" data-n="Instalación de InDesign" data-p="35" aria-pressed="false">InDesign <b>Q35</b></button><button type="button" class="opt" data-n="Instalación de Adobe XD" data-p="35" aria-pressed="false">Adobe XD <b>Q35</b></button><button type="button" class="opt" data-n="Instalación de Acrobat Pro" data-p="35" aria-pressed="false">Acrobat Pro <b>Q35</b></button><button type="button" class="opt" data-n="Instalación de After Effects" data-p="35" aria-pressed="false">After Effects <b>Q35</b></button></div></div><div class="grp"><h3>Programas · Q50 c/u</h3><div class="opts"><button type="button" class="opt" data-n="Instalación de Revit" data-p="50" aria-pressed="false">Revit <b>Q50</b></button><button type="button" class="opt" data-n="Instalación de Maya" data-p="50" aria-pressed="false">Maya <b>Q50</b></button><button type="button" class="opt" data-n="Instalación de Lumion" data-p="50" aria-pressed="false">Lumion <b>Q50</b></button><button type="button" class="opt" data-n="Instalación de 3ds Max" data-p="50" aria-pressed="false">3ds Max <b>Q50</b></button><button type="button" class="opt" data-n="Instalación de AutoCAD" data-p="50" aria-pressed="false">AutoCAD <b>Q50</b></button><button type="button" class="opt" data-n="Instalación de SketchUp" data-p="50" aria-pressed="false">SketchUp <b>Q50</b></button><button type="button" class="opt" data-n="Instalación de Cinema 4D" data-p="50" aria-pressed="false">Cinema 4D <b>Q50</b></button></div></div><div class="grp"><h3>Office y drivers</h3><div class="opts"><button type="button" class="opt" data-n="Microsoft Office 2013 – 2021" data-p="125" aria-pressed="false">Microsoft Office 2013 – 2021 <b>Q125</b></button><button type="button" class="opt" data-n="Actualización de drivers" data-p="50" aria-pressed="false">Actualización de drivers <b>Q50</b></button></div></div><p class="mut sm">¿Página web o ensamblar? Se cotizan aparte: <a class="lnk" href="paginas-web.html">Páginas web</a> · <a class="lnk" href="ensamblar.html">Ensamblar</a></p></div>
+<aside class="card sumc rv" aria-live="polite"><h3>Tu pedido</h3><ul id="sum" class="sum"></ul><div class="total"><span>Total estimado</span><b id="tot">Q0</b></div><p class="mut sm">Precios de referencia; confirmamos al cotizar.</p>
+<a class="btn" id="send" href="https://wa.me/50255338080?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener">Pedir información por WhatsApp <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.2-4.5A9 9 0 1 1 21 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.5-2-1-.8.8c-1-.4-1.8-1.2-2.2-2.2l.8-.8-1-2z"/></svg></a><button class="clear" id="clear" type="button">Limpiar selección</button></aside></div></div></section><div class="mbar" id="mbar"><div><small>Total estimado</small><b id="mtot">Q0</b></div><a class="btn" id="msend" href="https://wa.me/50255338080?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener">Pedir por WhatsApp</a></div></main>
+<footer><div class="wrap"><div class="fgrid"><div><a class="brand" href="index.html"><img class="logo" src="assets/logo.png" alt="" width="26" height="38">LYNX</a><p>Servicios de computación para preservar, proteger y potenciar tus dispositivos.</p></div>
+<div><h4>Servicios</h4><a href="index.html#mantenimiento">Mantenimiento</a><a href="programas.html">Programas</a><a href="paginas-web.html">Páginas web</a><a href="ensamblar.html">Ensamblar</a><a href="cotizador.html">Cotizador</a></div>
+<div><h4>Contacto</h4><a href="https://wa.me/50255338080?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+50255338080">+502 5533 8080</a><a href="https://instagram.com/lynx_gt_" target="_blank" rel="noopener">Instagram</a><a href="https://facebook.com/lynx_gt_" target="_blank" rel="noopener">Facebook</a><a href="index.html#faq">Preguntas frecuentes</a></div></div>
+<div class="quote">“Preserva, protege y potencia tus dispositivos”</div><p class="copy">© 2026 LYNX · Servicios de computación</p></div></footer>
+<a class="wafab" href="https://wa.me/50255338080?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.2-4.5A9 9 0 1 1 21 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.5-2-1-.8.8c-1-.4-1.8-1.2-2.2-2.2l.8-.8-1-2z"/></svg></a>
+<script src="js/main.js"></script></body></html>
